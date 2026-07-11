@@ -19,15 +19,15 @@ AI & Data Science student focused on building practical, user-centric solutions 
 ## Featured Projects
 ### Smart Waste Segregation System
 IoT-based waste monitoring system that tracks bin levels and sends alerts for efficient waste management.  
-[Repository](https://github.com/Sumitha007/smart-waste-segregation-system)
+[Repository](https://github.com/Sanjay-Mathivanan/SMART_WASTE_SEGREGATION.git)
 
 ### Gamified Learning Platform
 Interactive quiz platform with points, badges, and leaderboards to improve student engagement.  
-[Repository](https://github.com/Sumitha007/gamified-learning-platform)
+[Repository](https://github.com/Sumitha007/gamified_app.git)
 
 ### Lead Scoring AI
 Machine learning model that predicts conversion probability and prioritizes high-value leads.  
-[Repository](https://github.com/Sumitha007/lead-scoring-ai)
+[Repository](https://github.com/Sumitha007/Lead_Scoring-AI.git)
 
 ## Contact
 - LinkedIn: [sumitha-j](https://www.linkedin.com/in/sumitha-j)
